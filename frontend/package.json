@@ -8,7 +8,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@types/leaflet": "^1.9.22",
+    "@types/leaflet": "^1.9.23",
     "typescript": "^7.0.2",
     "vite": "^6.0.3"
   },
